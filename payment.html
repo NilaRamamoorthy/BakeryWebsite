@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+AU+NSW:wght@100..400&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./asserts/css/header.css">
+    <style>
+  .form-control1 {
+            background-color: #FFF8F0;
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+        }
+        .details-box, .cart-box {
+            border: 1.5px solid #D99A6C;
+            border-radius: 6px;
+            padding: 20px;
+            background: #fff;
+        }
+        .cart-box hr {
+            margin: 0.8rem 0;
+            border-top: 1px solid #F3E5AB;
+        }
+        .payment-icons img {
+            width: 45px;
+            height: auto;
+            margin-right: 8px;
+        }
+        .btn-place-order {
+            background-color:  #D99A6C;
+            color: #fff;
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+            font-weight: bold;
+            width: 100%;
+        }
+        .btn-place-order:hover {
+            background-color:#cb5c0c;
+        }
+        .payment-icons img{
+width: 45px;
+height: 37px;
+border: 2px solid rgb(231, 228, 228);
+border-radius: 3px;
+padding: 5px;
+cursor: pointer;
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+    <section class="header container-fluid">
+        <div class="left">
+            <img src="./asserts/images/logo.png" alt="Logo" />
+        </div>
+
+        <div class="middle">
+            <nav class="nav-links">
+                <a href="./index.html" >HOME</a>
+                <a href="./about.html" class="active">ABOUT US</a>
+                <a href="./ourproducts.html">OUR PRODUCTS</a>
+                <a href="./blog.html">BLOG</a>
+                <a href="./contact.html">CONTACT US</a>
+            </nav>
+            <div class="search-bar">
+                <i class="bi bi-search search-icon"></i>
+                 <input type="text" class="form-control d-inline-block" 
+           style="width:200px; cursor:pointer;" 
+           placeholder="SEARCH HERE " 
+           onclick="window.location.href='search.html'">
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="header-icons">
+                <a href="./wishlist.html" class="me-2 text-dark"><i class="bi bi-heart"></i></a>
+                <a href="./bell.html" class="me-2 text-dark"><i class="bi bi-bell"></i></a>
+                <a href="./cart.html" class="text-dark"><i class="bi bi-bag"></i></a>
+            </div>
+            <a href="./login.html" class="login-btn text-decoration-none d-inline-block mt-2">LOGIN</a>
+        </div>
+    </section>
+<!-- Details -->
+   <div class="container py-4">
+    <h4 class="mb-4">Details</h4>
+    <div class="row g-4">
+        
+        <!-- Left Column - Details Form -->
+        <div class="col-lg-7">
+            <div class="details-box">
+                <form method="get" action="./confirmed.html">
+                    <div class="mb-3">
+                        <label class="form-label">First Name <span class="text-danger">*</span></label>
+                        <input type="text" class="form-control form-control1" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Company Name</label>
+                        <input type="text" class="form-control form-control1">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Street Address</label>
+                        <input type="text" class="form-control form-control1" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Apartment, Floor, etc (Optional)</label>
+                        <input type="text" class="form-control form-control1" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Tower/City <span class="text-danger">*</span></label>
+                        <input type="text" class="form-control form-control1">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Phone Number <span class="text-danger">*</span></label>
+                        <input type="tel" class="form-control form-control1" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Email Address <span class="text-danger">*</span></label>
+                        <input type="email" class="form-control form-control1" required>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" checked>
+                        <label class="form-check-label">
+                            Save this information for faster check-out next time
+                        </label>
+                    </div>
+          
+            </div>
+        </div>
+
+        <!-- Right Column - Cart Total -->
+        <div class="col-lg-5">
+            <div class="cart-box">
+                <h5 class="mb-3">Cart Total</h5>
+                <div class="d-flex justify-content-between">
+                    <span>Subtotal:</span>
+                    <span  id="summarySubtotal">₹0</span>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between">
+                    <span>Discount:</span>
+                    <span id="summaryDiscount">₹0</span>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between">
+                    <span>Shipping:</span>
+                    <span id="summaryShipping">Free</span>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between fw-bold">
+                    <span>Total:</span>
+                    <span id="summaryTotal">₹1950</span>
+                </div>
+                
+                <!-- Payment Options -->
+                <div class="payment-icons my-3 d-flex flex-wrap gap-3">
+                    <img src="https://images.seeklogo.com/logo-png/33/2/google-pay-logo-png_seeklogo-334912.png" alt="GPay" width="25">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Pay" width="25">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon Pay">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="Mastercard">
+                    <button class="btn btn-light btn-sm border ms-1">+ ADD</button>
+                </div>
+
+                <!-- Cash on delivery -->
+                <div class="form-check mb-3">
+                    <input type="radio" name="payment" id="cod" class="form-check-input" checked>
+                    <label for="cod" class="form-check-label">Cash on delivery</label>
+                </div>
+
+                <!-- Place Order Button -->
+                <button class="btn-place-order" type="submit" id="placeOrderBtn">Place Order</button>
+            </div>
+        </div>
+      </form>
+    </div>
+</div>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- Logo Section -->
+                <div class="col-md-3 logo">
+                    <img src="./asserts/images/logo2.png" alt="Cherii Logo">
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <a href="./delivery.html">Track Your Order</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Refund & Cancellation Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <!-- Shop -->
+                <div class="col-md-3">
+                    <h5>Shop</h5>
+                    <a href="#">Cookies</a>
+                    <a href="#">Muesli</a>
+                    <a href="#">Granola Bars</a>
+                    <a href="#">Seed Mixes</a>
+                    <a href="#">Gift Boxes</a>
+                    <a href="#">Super Savers</a>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-3">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i>No.45, Anna Salai, T. Nagar,<br>Chennai - 600 017</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i>info@cherii.com</p>
+                    <p><i class="bi bi-telephone-fill me-2"></i>+123 456 7890</p>
+                    <h6 class="mt-3">Follow us</h6>
+                    <div class="d-flex social-icons mt-2">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Load cart items from localStorage
+let cartItems = JSON.parse(localStorage.getItem("cart")) || [];
+
+// Calculate summary
+function updateSummary() {
+    let subtotal = 0;
+    cartItems.forEach(item => {
+        subtotal += item.price * item.quantity;
+    });
+
+    let shipping = subtotal > 1000 ? 0 : 50; // Example: Free shipping if > 1000
+    let discount = 0; // You can update this logic if you have coupons
+    let total = subtotal - discount + shipping;
+
+    // Update UI
+    document.getElementById("summarySubtotal").innerText = `₹ ${subtotal}`;
+    document.getElementById("summaryDiscount").innerText = `₹ ${discount}`;
+    document.getElementById("summaryShipping").innerText = shipping === 0 ? "Free" : `₹ ${shipping}`;
+    document.getElementById("summaryTotal").innerText = `₹ ${total}`;
+}
+
+// Run on page load
+updateSummary();
+</script>
+
+
+</body>
+
+</html>

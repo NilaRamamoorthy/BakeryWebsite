@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cakes Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+AU+NSW:wght@100..400&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+        <!-- Font Awesome -->
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="./asserts/css/header.css">
+    <style>
+        .sav-card {
+            border-radius: 10px;
+            overflow: hidden;
+            background: #fff;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .sav-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .wishlist-icon {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 1.4rem;
+            color: #fff;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 5px;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .wishlist-icon.active {
+            color: red;
+            background: #fff;
+        }
+
+        .sav-info {
+            background: rgba(252, 238, 181,0.7);
+            padding: 10px;
+            text-align: center;
+        }
+
+        .sav-name {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .sav-price {
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="header container-fluid">
+        <div class="left">
+            <img src="./asserts/images/logo.png" alt="Logo" />
+        </div>
+
+        <div class="middle">
+            <nav class="nav-links">
+                <a href="./index.html">HOME</a>
+                <a href="./about.html">ABOUT US</a>
+                <a href="./ourproducts.html"  class="active">OUR PRODUCTS</a>
+                <a href="./blog.html">BLOG</a>
+                <a href="./contact.html">CONTACT US</a>
+            </nav>
+            <div class="search-bar">
+                <i class="bi bi-search search-icon"></i>
+               <input type="text" class="form-control d-inline-block" 
+           style="width:200px; cursor:pointer;" 
+           placeholder="SEARCH HERE " 
+           onclick="window.location.href='search.html'">
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="header-icons">
+                <a href="./wishlist.html" class="me-2 text-dark"><i class="bi bi-heart"></i></a>
+                      <a href="./bell.html" class="me-2 text-dark"><i class="bi bi-bell"></i></a>
+                <a href="./cart.html" class="text-dark"><i class="bi bi-bag"></i></a>
+            </div>
+            <a href="./login.html" class="login-btn text-decoration-none d-inline-block mt-2">LOGIN</a>
+        </div>
+    </section>
+
+    <!-- Main -->
+
+    <div class="container py-5">
+        <div class="text-center mb-4">
+            <h2 class="fw-bold" style="color: #D99A6C;">Savouries</h2>
+        </div>
+        <div class="row g-4" id="sav-list">
+            <!-- Cakes inserted by JS -->
+        </div>
+    </div>
+    <!-- Footer -->
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- Logo Section -->
+                <div class="col-md-3 logo">
+                    <img src="./asserts/images/logo2.png" alt="Cherii Logo">
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                  <a href="./delivery.html">Track Your Order</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Refund & Cancellation Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <!-- Shop -->
+                <div class="col-md-3">
+                    <h5>Shop</h5>
+                    <a href="./cookies.html">Cookies</a>
+                    <a href="./cakes.html">Cakes</a>
+                    <a href="#">Savouries</a>
+                    <a href="./sweets.html">Sweets</a>
+                    <a href="#">Gift Boxes</a>
+                    <a href="#">Super Savers</a>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-3">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i>No.45, Anna Salai, T. Nagar,<br>Chennai - 600 017</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i>info@cherii.com</p>
+                    <p><i class="bi bi-telephone-fill me-2"></i>+123 456 7890</p>
+                    <h6 class="mt-3">Follow us</h6>
+                    <div class="d-flex social-icons mt-2">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const savouries = [
+            { id: 31, name: "Masala Mathri", price: 600, img: "https://www.tarladalal.com/media/recipe/mainphoto/2025/02/08/big_masala_mathri%2C_how_to_make_mathri-17337.webp" },
+            { id: 32, name: "Namak Para", price: 700, img: "https://vegehomecooking.com/wp-content/uploads/2023/10/NamakParaFeaturedImage-1.jpg" },
+            { id: 33, name: "Muruku/Chakli", price: 850, img: "https://sumafoods.com/cdn/shop/files/Chakali_Muruku_3_d746757f-6f6f-4825-95d5-3f97785212d2.jpg?v=1711103217" },
+            { id: 34, name: "Sav(Plain/Masala)", price: 500, img: "https://m.media-amazon.com/images/I/51EB8H+SrNL._UF1000,1000_QL80_.jpg" },
+            { id: 35, name: "Khakhra", price: 650, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc_RwmlY8oLMrXzoaV88mCeWRslEcggJt0AiingqJbi6i0lPYK1xy7CbFPYWsl52Zqn8o&usqp=CAU" },
+            { id: 36, name: "Ribbon Pakoda", price: 550, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdEHwfCnrD1dtTYpfr0eAwJeIZOD1D5Z6OPA&s" },
+            { id: 37, name: "Mixture", price: 1200, img: "https://img.taste.com.au/Okb8q8Ce/w720-h480-cfill-q80/taste/2013/09/classic-no-bake-vanilla-cheesecake-cropped-199969-1.jpg" },
+            { id: 38, name: "Garlic Knots", price: 600, img: "https://thescranline.com/wp-content/uploads/2022/07/CARROT-CAKE-thumbnail-24.jpg" },
+            { id: 39, name: "Salted Pretzels", price: 1250, img: "https://simshomekitchen.com/wp-content/uploads/2023/08/Tiramisu-birthday-cake-recipe.jpg" },
+            { id: 40, name: "Savory Muffins", price: 900, img: "https://www.warmoven.in/cdn/shop/files/fruite-cake.jpg?v=1749833455&width=1080" },
+            { id: 41, name: "Puffs", price: 700, img: "https://api.photon.aremedia.net.au/wp-content/uploads/sites/4/2024/02/WordpressCoffeeWalnutCake2.jpg?fit=900%2C900" },
+            
+        ];
+localStorage.setItem("savouriesData", JSON.stringify(savouries));
+
+
+        function loadSavouries() {
+            const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+            const savList = document.getElementById("sav-list");
+            savList.innerHTML = savouries.map(sav => `
+    <div class="col-sm-6 col-md-4">
+      <div class="sav-card">
+        <img src="${sav.img}" alt="${sav.name}">
+        <i class="fa${wishlist.includes(sav.id) ? 's' : 'r'} fa-heart wishlist-icon ${wishlist.includes(sav.id) ? 'active' : ''}" onclick="toggleWishlist(${sav.id}, this)"></i>
+        <a class="text-decoration-none text-dark" href="./details.html"><div class="sav-info">
+          <div class="sav-name">${sav.name.toUpperCase()}</div>
+          <div class="sav-price">From: ₹${sav.price} per kg</div>
+        </div>
+      </div></a>
+    </div>
+  `).join('');
+        }
+
+      function toggleWishlist(id, icon) {
+       let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+       if (wishlist.includes(id)) {
+           wishlist = wishlist.filter(item => item !== id);
+           icon.classList.remove("active");
+           icon.classList.replace("fas", "far");
+       } else {
+           wishlist.push(id);
+           icon.classList.add("active");
+           icon.classList.replace("far", "fas");
+       }
+       localStorage.setItem("wishlist", JSON.stringify(wishlist));
+   }
+
+   // ✅ Correct function call
+   loadSavouries();
+    </script>
+
+</body>
+
+</html>

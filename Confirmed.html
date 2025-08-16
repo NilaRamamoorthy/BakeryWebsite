@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+AU+NSW:wght@100..400&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./asserts/css/header.css">
+    <style>
+
+ .container {
+        max-width: 600px;
+        padding: 20px;
+    }
+    h1 {
+        color: #1a1a3d;
+        font-size: 2rem;
+        margin-top: 10px;
+    }
+    p {
+        color: #7a7a8c;
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+    .order-id {
+        font-weight: bold;
+        margin-top: 20px;
+    }
+    canvas {
+        position: fixed;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+    }
+
+       .btn11 {
+        display: inline-block;
+        background-color: #D99A6C;
+        color: white;
+        padding: 12px 24px;
+        margin-top: 20px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 1rem;
+        transition: 0.3s ease;
+    }
+    .btn:hover {
+        background-color: #b0500b;
+    }
+
+    </style>
+</head>
+
+<body>
+
+    <section class="header container-fluid">
+        <div class="left">
+            <img src="./asserts/images/logo.png" alt="Logo" />
+        </div>
+
+        <div class="middle">
+            <nav class="nav-links">
+                <a href="./index.html" >HOME</a>
+                <a href="./about.html" class="active">ABOUT US</a>
+                <a href="./ourproducts.html">OUR PRODUCTS</a>
+                <a href="./blog.html">BLOG</a>
+                <a href="./contact.html">CONTACT US</a>
+            </nav>
+            <div class="search-bar">
+                <i class="bi bi-search search-icon"></i>
+                 <input type="text" class="form-control d-inline-block" 
+           style="width:200px; cursor:pointer;" 
+           placeholder="SEARCH HERE " 
+           onclick="window.location.href='search.html'">
+            </div>
+        </div>
+
+        <div class="right">
+            <a href="./login.html" class="login-btn text-decoration-none d-inline-block mt-2">LOGIN</a>
+        </div>
+    </section>
+
+        <!-- Confetti -->
+<canvas id="confettiCanvas"></canvas>
+
+<div class="container text-center">
+    <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" alt="Success" width="100">
+    <div class="order-id">Order ID: OCD1232</div>
+    <h1>Your Order Is Completed!</h1>
+    <p>Thank you for your order! Your order is being processed and will be completed within 3–6 hours.<br>
+       You will receive an email confirmation when your order is completed.</p>
+
+         <a href="./index.html" class="btn btn11">Continue Shopping</a>
+</div>
+
+  
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Confetti Animation
+const confettiCanvas = document.getElementById('confettiCanvas');
+const ctx = confettiCanvas.getContext('2d');
+confettiCanvas.width = window.innerWidth;
+confettiCanvas.height = window.innerHeight;
+
+const confettiPieces = [];
+const colors = ['#FF0A54', '#FF477E', '#FF85A1', '#FBB1BD', '#FFB703', '#FB8500', '#219EBC', '#8ECAE6'];
+
+function ConfettiPiece() {
+    this.x = Math.random() * confettiCanvas.width;
+    this.y = Math.random() * confettiCanvas.height - confettiCanvas.height;
+    this.size = Math.random() * 8 + 4;
+    this.color = colors[Math.floor(Math.random() * colors.length)];
+    this.speed = Math.random() + 1;
+    this.tilt = Math.random() * 10 - 10;
+    this.tiltAngleIncrement = Math.random() * 0.07 + 0.05;
+    this.tiltAngle = 0;
+
+    this.draw = function() {
+        ctx.beginPath();
+        ctx.lineWidth = this.size;
+        ctx.strokeStyle = this.color;
+        ctx.moveTo(this.x + this.tilt + this.size / 2, this.y);
+        ctx.lineTo(this.x + this.tilt, this.y + this.tilt + this.size / 2);
+        ctx.stroke();
+    };
+
+    this.update = function() {
+        this.tiltAngle += this.tiltAngleIncrement;
+        this.y += (Math.cos(this.speed) + this.size + this.speed) / 2;
+        this.tilt = Math.sin(this.tiltAngle - this.size / 3) * 15;
+        if (this.y > confettiCanvas.height) {
+            this.y = -this.size;
+            this.x = Math.random() * confettiCanvas.width;
+        }
+    };
+}
+
+function createConfetti() {
+    for (let i = 0; i < 150; i++) {
+        confettiPieces.push(new ConfettiPiece());
+    }
+}
+
+function renderConfetti() {
+    ctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+    for (let i = 0; i < confettiPieces.length; i++) {
+        confettiPieces[i].update();
+        confettiPieces[i].draw();
+    }
+    requestAnimationFrame(renderConfetti);
+}
+
+createConfetti();
+renderConfetti();
+
+window.addEventListener('resize', () => {
+    confettiCanvas.width = window.innerWidth;
+    confettiCanvas.height = window.innerHeight;
+});
+</script>
+
+</body>
+
+</html>

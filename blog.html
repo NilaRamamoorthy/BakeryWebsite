@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+AU+NSW:wght@100..400&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./asserts/css/header.css">
+    <style>
+
+  .bakery-blog-section h5,
+  .bakery-blog-section h6 {
+    color: #e67e22; /* warm orange tone */
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .bakery-blog-section p {
+    font-size: 1rem;
+    line-height: 1.7;
+    font-family: 'Poppins', sans-serif;
+  }
+
+/* What you will find */
+  .what-youll-find h5 {
+    color: #e67e22;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .what-youll-find h6 {
+    color: #cc8a46;
+    font-weight: 600;
+  }
+
+  .what-youll-find p {
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+  }
+
+    </style>
+</head>
+
+<body>
+
+    <section class="header container-fluid">
+        <div class="left">
+            <img src="./asserts/images/logo.png" alt="Logo" />
+        </div>
+
+        <div class="middle">
+            <nav class="nav-links">
+                <a href="./index.html" >HOME</a>
+                <a href="./about.html" >ABOUT US</a>
+                <a href="./ourproducts.html">OUR PRODUCTS</a>
+                <a href="./blog.html" class="active">BLOG</a>
+                <a href="./contact.html">CONTACT US</a>
+            </nav>
+            <div class="search-bar">
+                <i class="bi bi-search search-icon"></i>
+                 <input type="text" class="form-control d-inline-block" 
+           style="width:200px; cursor:pointer;" 
+           placeholder="SEARCH HERE " 
+           onclick="window.location.href='search.html'">
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="header-icons">
+                <a href="./wishlist.html" class="me-2 text-dark"><i class="bi bi-heart"></i></a>
+                     <a href="./bell.html" class="me-2 text-dark"><i class="bi bi-bell"></i></a>
+                <a href="./cart.html" class="text-dark"><i class="bi bi-bag"></i></a>
+            </div>
+            <a href="./login.html" class="login-btn text-decoration-none d-inline-block mt-2">LOGIN</a>
+        </div>
+    </section>
+
+<!-- Blog -->
+    <section class="bakery-blog-section py-5" style="background-color: #fef6ee;">
+  <div class="container">
+    
+    <!-- Title -->
+    <h3 class="text-center fw-bold mb-4"  style="color: #D99A6C">Welcome to Our Bakery Blog</h3>
+
+    <!-- Content Row -->
+    <div class="row align-items-center">
+      
+      <!-- Image -->
+      <div class="col-md-6 text-center mb-4 mb-md-0">
+        <img src="./asserts/images/0f8f93a337da9a0dcee0ce796622770d 1.png" alt="Fresh Bread" class="img-fluid rounded shadow" style="max-width: 90%;">
+      </div>
+
+      <!-- Text -->
+      <div class="col-md-6">
+        <h3 class="fw-bold text-center mb-3">Fresh Bakes, Sweet Stories & Artisan Inspiration</h3>
+        <p class="text-center fw-bold fs-6">
+          At Cherii Bakery, our passion for baking goes beyond the oven—it’s a story we love to share. 
+          This blog is your go-to destination for everything sweet, savory, and lovingly handmade. 
+          Whether you're a fellow baker, a food lover, or just someone who enjoys the warmth of freshly baked bread, 
+          our blog is filled with something just for you.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- What you will find -->
+
+<section class="what-youll-find py-5" style="background-color: #fdf6ee;">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Text Content -->
+      <div class="col-md-6 mb-4 mb-md-0">
+        <h3 class="fw-bold mb-4"  style="color: #D99A6C;">What You’ll Find Here:</h3>
+
+        <div class="mb-4">
+          <h6 class="fw-bold fs-4"  style="color: #d2aa8d;">Behind-the-Scenes Stories</h6>
+          <p class="fw-bold fs-6">Get a peek inside our kitchen, meet our talented bakers, and learn what goes into creating your favorite pastries, cakes, and loaves.</p>
+        </div>
+
+        <div class="mb-4">
+          <h6 class="fw-bold fs-4"  style="color: #d2aa8d;">Seasonal Specials & New Arrivals</h6>
+          <p class="fw-bold fs-6">Be the first to know about our latest menu additions, seasonal treats, and limited-edition goodies.</p>
+        </div>
+
+        <div class="mb-4">
+          <h6 class="fw-bold fs-4"  style="color: #d2aa8d;">Recipes & Baking Tips</h6>
+          <p class="fw-bold fs-6">Try your hand at some of our favorite recipes and get expert tips to help you bake like a pro at home.</p>
+        </div>
+
+        <div class="mb-4">
+          <h6 class="fw-bold fs-4"  style="color: #d2aa8d;">Customer Spotlights & Events</h6>
+          <p class="fw-bold fs-6">We love our community! Read about our amazing customers, featured events, and special moments shared in our bakery.</p>
+        </div>
+
+        <div class="mb-4">
+          <h6 class=" fw-bold fs-4"  style="color: #d2aa8d;">Sustainability & Ingredients</h6>
+          <p class="fw-bold fs-6">Learn more about the ingredients we use, our sourcing practices, and how we’re working to bake better—for you and the planet.</p>
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="col-md-6 text-center">
+        <img src="./asserts/images/25a11452da0161a6bbaae3066a7d8d1c 1.png" alt="Blueberry Dessert" class="img-fluid rounded shadow" style="max-width: 90%;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Subscribe Text -->
+ <section class="blog-subscribe-text py-5" style="background-color: #fdf6ee;">
+  <div class="container">
+    <div class="row">
+      <div class="col text-center">
+        <p class="fw-bold fs-3" style="color: #6c3e26;">
+          Whether you're here for mouthwatering ideas or curious about what’s next in our oven, <br class="d-none d-md-block">
+          our blog is a delicious stop on your journey. Stay connected with us, leave a comment, and <br class="d-none d-md-block">
+          don’t forget to subscribe so you never miss a crumb!
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Footer -->
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- Logo Section -->
+                <div class="col-md-3 logo">
+                    <img src="./asserts/images/logo2.png" alt="Cherii Logo">
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <a href="./delivery.html">Track Your Order</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Refund & Cancellation Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <!-- Shop -->
+                <div class="col-md-3">
+                    <h5>Shop</h5>
+                    <a href="#">Cookies</a>
+                    <a href="#">Muesli</a>
+                    <a href="#">Granola Bars</a>
+                    <a href="#">Seed Mixes</a>
+                    <a href="#">Gift Boxes</a>
+                    <a href="#">Super Savers</a>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-3">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i>No.45, Anna Salai, T. Nagar,<br>Chennai - 600 017</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i>info@cherii.com</p>
+                    <p><i class="bi bi-telephone-fill me-2"></i>+123 456 7890</p>
+                    <h6 class="mt-3">Follow us</h6>
+                    <div class="d-flex social-icons mt-2">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>
